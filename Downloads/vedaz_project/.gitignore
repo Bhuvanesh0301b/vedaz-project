@@ -1,0 +1,17 @@
+# Secrets — never commit these
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated/output files (regenerate locally, don't commit)
+generated_chats.jsonl
+quality_test_results.json
+
+# OS
+.DS_Store
+Thumbs.db
